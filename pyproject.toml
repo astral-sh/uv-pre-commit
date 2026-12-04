@@ -2,7 +2,7 @@
 name = "uv-pre-commit"
 version = "0.0.0"
 dependencies = [
-    "uv==0.13.12",
+    "uv==0.13.13",
 ]
 
 [project.optional-dependencies]
